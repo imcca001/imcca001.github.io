@@ -1,37 +1,87 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Startup</title>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ian Lenny</title>
+  <meta name="description" content="Co-founder and technical lead at ATTN Labs. Building data systems and testing AI models on tasks from real work.">
+  <link rel="canonical" href="https://ianlenny.com/">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      color: #18181b;
+      background: #ffffff;
+      max-width: 650px;
+      margin: 56px auto 72px;
+      padding: 0 20px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+    }
+    h2 {
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #52525b;
+      margin: 34px 0 10px;
+    }
+    p {
+      margin: 0 0 14px;
+    }
+    .links {
+      font-size: 14px;
+      margin: 0 0 26px;
+      color: #71717a;
+    }
+    .links a {
+      margin-right: 14px;
+    }
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ul {
+      padding-left: 18px;
+      margin: 0;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Ian Lenny</h1>
+    <p>I build data systems and test AI models on tasks from my work. I live in Austin, TX, and I am relocating to the San Francisco Bay Area.</p>
+    <nav class="links" aria-label="Links">
+      <a href="https://github.com/imcca001">GitHub</a>
+      <a href="https://www.kaggle.com/ianlenny">Kaggle</a>
+      <a href="https://www.linkedin.com/in/ian-lenny-056a3a14/">LinkedIn</a>
+      <a href="mailto:ian.lenny@gmail.com">Email</a>
+    </nav>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
+    <h2>About</h2>
+    <p>I co-founded ATTN Labs in December 2018 and lead its technical work. I build and run PostgreSQL, Python, and TypeScript data systems for 13+ consumer brands, connecting Meta Ads, Shopify, Asana, Slack, and reporting pipelines.</p>
+    <p>From 2011 to 2017 I served as a U.S. Army officer at Fort Bragg and in Afghanistan, including as an advisor embedded with partner commanders on a Security Force Assistance Team. I earned a B.S. in Mandarin Chinese at West Point with a minor in nuclear engineering. Later I took graduate coursework in computer science and business at the University of Chicago and completed Launch School's software engineering core curriculum.</p>
+    <p>Lately, I have been looking at what automated tests miss. A failed API request can count as a wrong answer, and a model reviewing an ad can miss a defect a person catches. In December 2026 I published two small public examples drawn from this work.</p>
 
-    <!-- Note that the below Bootstrap file is a specific version. If you grab the most
-    current from Bootstrap website, you will see the button grow transition being a lot faster
-    than in my video. Use whichever style sheet you like best! -->
-    <!-- Bootstrap CSS from a CDN. This way you don't have to include the bootstrap file yourself -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-
-    <!-- My own stylesheet -->
-    <link href="style.css" rel="stylesheet">
-  </head>
-  <body>
-    <header class="startup text-center text-white d-flex">
-      <div class="container my-auto">
-        <div class="row">
-          <div class="col-lg-12 my-auto">
-            <h1 class="text-uppercase faded">
-              <strong>the biggest startup event of the year</strong>
-            </h1>
-            <hr>
-          </div>
-          <div class="col-lg-12 my-auto">
-            <button class="btn btn-primary btn-xl">Find Out More</button>
-          </div>
-        </div>
-      </div>
-    </header>
-
-  </body>
-
+    <h2>Selected Work</h2>
+    <ul>
+      <li><strong>ATTN Labs (2018&ndash;present):</strong> Production data systems for 13+ consumer brands, including a Shopify integration on Google Cloud Run with 15 test suites and 53 passing checks.</li>
+      <li><strong>U.S. Army (2011&ndash;2017):</strong> Security Force Assistance Team advisor embedded with partner commanders in Afghanistan, and operations officer for a 900-person organization.</li>
+      <li><a href="https://github.com/imcca001/ai-eval-benchmarks"><strong>ai-eval-benchmarks</strong></a>: Apache 2.0 code and tests for <a href="https://www.kaggle.com/benchmarks/ianlenny/cpg-brief-compliance-shared-state-vs-raw-prompts">brief compliance</a> and <a href="https://www.kaggle.com/benchmarks/ianlenny/cpg-visual-spec-compliance-and-multimodal-defect-qa">visual defect detection</a>.</li>
+      <li><a href="https://ianlenny700418.substack.com/p/why-frontier-vision-models-fail-1"><strong>Testing vision models on 30 pairs of ads</strong></a>: Which defects vision models missed across 30 defective and corrected ad pairs.</li>
+      <li><a href="https://ianlenny700418.substack.com/p/why-big-brand-rule-docs-still-leak"><strong>Where models failed to follow written brand rules</strong></a>: Notes comparing a written rulebook against structured JSON rules and deterministic checks.</li>
+    </ul>
+  </main>
+</body>
 </html>
